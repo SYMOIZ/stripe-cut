@@ -1,0 +1,5 @@
+{
+  "pilot": "(()=>{let i=0;const seq=[['ArrowRight',800],['ArrowUp',300],['ArrowLeft',1500],['ArrowUp',300],['ArrowRight',1500]];const go=()=>{const [code,ms]=seq[i++%seq.length];window.dispatchEvent(new KeyboardEvent('keydown',{code}));window.dispatchEvent(new KeyboardEvent('keyup',{code}));window.__pilot=setTimeout(go,ms)};go()})()",
+  "wait": 3500,
+  "check": "window.__game.score > 0"
+}
