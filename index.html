@@ -2,28 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="Stripe Cut: A 3D lawn mowing challenge across five gardens." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="description" content="Stripe Cut: a 3D browser game with 20 levels." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='28'>🌿</text></svg>" />
   <title>Stripe Cut</title>
 </head>
 <body>
-  <canvas id="game" aria-label="Stripe Cut play area"></canvas>
-  <div id="hud" hidden>
-    <span>Score <b id="score">0</b></span><span>Best <b id="best">0</b></span><span id="status"></span>
-    <button id="pause">Pause</button><button id="mute">Sound on</button>
-  </div>
-  <div id="pad" hidden><button data-key="ArrowLeft" aria-label="Left">◀</button><button data-key="ArrowUp" aria-label="Up">▲</button><button data-key="ArrowDown" aria-label="Down">▼</button><button data-key="ArrowRight" aria-label="Right">▶</button></div>
-  <section id="menu" class="panel">
-    <h1>Stripe <em>Cut</em></h1>
-    <p>Mow 92% of each lawn before the fuel runs out. Flower beds are off limits: bumping one burns extra fuel.</p>
-    <button id="play">Start the mower</button>
-    <p class="small">Arrows or WASD, or the on-screen pad. P pauses, M mutes.</p>
-  </section>
-  <section id="paused" class="panel" hidden><h2>Paused</h2><button id="resume">Resume</button></section>
-  <section id="over" class="panel" hidden>
-    <h2 id="over-title">Done</h2><p class="final" id="final">0</p><p id="summary"></p><button id="again">Play again</button>
-  </section>
+  <canvas id="game" aria-label="Game scene"></canvas>
+  <main id="ui"></main>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

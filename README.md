@@ -1,39 +1,32 @@
 # Stripe Cut
 
-A 3D lawn mowing challenge across five gardens. It runs in the browser on desktop and phone.
+Mow 90% of the lawn around the flower beds before the fuel runs out. It runs in the browser on desktop and phone.
 
 **Play it: https://stripe-cut.vercel.app**
 
-![Gameplay](screenshots/desktop-gameplay.png)
+![Stripe Cut gameplay](screenshots/desktop-play.png)
 
 ## Features
 
-- Five gardens with more flower beds and less spare fuel
-- Light and dark stripes follow your mowing direction
-- A grade for every garden, based on fuel left
-- Pause, mute and a best score saved in your browser
+- 20 levels, each faster or harder, with 1 to 3 stars
+- Clearing a level moves you straight to the next one, announced by a banner at the top
+- Three colour themes: one free, two unlocked with stars
+- Level map, pause, sound setting; progress saved in your browser
 - Art and sound generated in code, with no asset downloads
 
-## How to play
+## Controls
 
-Mow 92% of each lawn before the fuel runs out. Flower beds are off limits: bumping one burns extra fuel.
-
-| Action | Control |
-| --- | --- |
-| Steer the mower | Arrows, WASD or on-screen pad (it keeps rolling) |
-| Pause / mute | P or Esc / M, or the buttons |
+| Touch / mouse | Keyboard | Pause |
+| --- | --- | --- |
+| Swipe to steer | Arrows or WASD | P or Esc |
 
 ## Screenshots
 
-| Menu | End of game |
-| --- | --- |
-| ![Menu](screenshots/desktop-menu.png) | ![End of game](screenshots/desktop-game-over.png) |
+| Home | Level map | Playing | Level up |
+| --- | --- | --- | --- |
+| <img src="screenshots/phone-home.png" width="200" alt="Home"> | <img src="screenshots/phone-levels.png" width="200" alt="Level map"> | <img src="screenshots/phone-play.png" width="200" alt="Playing"> | <img src="screenshots/phone-levelup.png" width="200" alt="Level up banner"> |
 
-| Phone menu | Phone gameplay | Phone end of game |
-| --- | --- | --- |
-| <img src="screenshots/mobile-menu.png" width="240" alt="Menu on a phone-sized screen"> | <img src="screenshots/mobile-gameplay.png" width="240" alt="Gameplay on a phone-sized screen"> | <img src="screenshots/mobile-game-over.png" width="240" alt="End of game on a phone-sized screen"> |
-
-Images were captured from the production build running in Google Chrome; phone images use mobile emulation.
+Captured from the production build in Google Chrome.
 
 ## Technology
 
@@ -53,17 +46,18 @@ npm run dev
 ## Test, build and deploy
 
 ```bash
-npm test          # game rule tests
+npm test          # rules, and that all 20 levels can be won
 npm run build     # output in dist/
 npm run preview   # serve the build locally
 ```
 
-Optional browser test (Python, Playwright, Google Chrome): `python3 tests/smoke.py http://localhost:4173`
+The optional browser test needs Python, Playwright and Google Chrome:
+`python3 tests/smoke.py http://localhost:4173`
 
-Deployment: connected to Vercel with the Vite preset; every push to `main` publishes. No environment variables.
+Deployment: the repository is connected to Vercel with the Vite preset, so every push to `main` publishes. No environment variables are needed.
 
 ## Credits and license
 
 Developed by Syed Moiz Musharraf with AI assistance (Claude).
 
-Copyright (c) 2026 Syed Moiz Musharraf. All rights reserved. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Copyright (c) 2026 Syed Moiz Musharraf. All rights reserved. See [LICENSE](LICENSE). Third-party software is listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
